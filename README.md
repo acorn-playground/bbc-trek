@@ -40,3 +40,7 @@ It produces `build/trek.ssd` (boot with SHIFT-BREAK) and `build/trek.sym`, debug
 | `assets/font.txt` | hand-drawn Orbitron-style pixel font |
 | `assets/*.png` | the original game's board pieces and title ship, converted by `tools/mkassets.py` |
 | `tools/mkassets.py` | generates font, sprites, title image and dial data into `build/` |
+
+## License
+
+BBC-Trek is released under the [MIT License](LICENSE).
